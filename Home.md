@@ -45,8 +45,11 @@ git push --set-upstream origin exampleBranch
 ** After you use the set upstream flag you don't have to again for the same branch you can just use - git push
 
 //Now that you have push your changes to your remote Github branch you can create a pull request
+
 //Go to Github.com and go to the CS3280Group9 repository and click on the branch tab
+
 //From the branch tab you will see your branch listed and you can click the button "Create pull request"
+
 //Add your pull request message and pull request reviewers and create the pull request
 
 //Now it is ready for others to review and they will either accept or reject your changes
