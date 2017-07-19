@@ -39,13 +39,19 @@ git commit
 //Now your changes have been committed locally
 
 //Next you should make sure that your branch is up to date with the latest code changes using a git pull on master
+
 git checkout master
+
 git pull
 
 //If there were no changes you can proceed to pushing your changes else do the following:
+
 *Resolve any conflicts on master branch*
+
 git commit
+
 git checkout example branch
+
 git merge master
 
 //Next you need to push your changes to a Github branch
